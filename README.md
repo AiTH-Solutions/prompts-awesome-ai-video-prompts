@@ -104,6 +104,8 @@ AI video prompts are text instructions used to guide AI models in generating hig
 - [Discussion Forum](https://github.com/geekjourney/awesome-ai-video-prompts/discussions)
 - [Case Sharing](https://github.com/geekjourney/awesome-ai-video-prompts/issues)
 
+- [MiniMax H3 1K Prompt Curation](https://github.com/yangzhou-chaofan/minimax-h3-1000-prompts) — curated index of the H3 1K prompt dataset: 3-field prompt anatomy, 10 hand-picked reusable prompts, and a model comparison. Interactive atlas: [neta.art H3 1000 Prompt List](https://neta.art/use-cases/en/h3-1000-prompt-list)
+
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
